@@ -1,0 +1,108 @@
+<svg width="100%" height="556" viewBox="0 0 900 556" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Section Outer Container -->
+  <rect width="900" height="556" rx="16" fill="#141414" stroke="#DFDED7" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Card 1: African Chess Academy -->
+  <g transform="translate(20, 20)">
+    <rect width="420" height="162" rx="12" fill="#191919" stroke="#BDFB04" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#232914" stroke="#BDFB04" stroke-opacity="0.6"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="22">♟</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">African Chess Academy</text>
+    <rect x="72" y="44" width="66" height="18" rx="9" fill="#BDFB04"/>
+    <text x="105" y="56.5" text-anchor="middle" fill="#191919" font-family="ui-monospace, monospace" font-size="10" font-weight="800">● ACTIVE</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Ed-tech platform powering student cohorts,</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">tournaments, and coach portals.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#252525"/><text x="32" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Next.js</text>
+      <rect x="70" y="0" width="84" height="22" rx="5" fill="#252525"/><text x="112" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">TypeScript</text>
+      <rect x="160" y="0" width="74" height="22" rx="5" fill="#252525"/><text x="197" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Supabase</text>
+      <rect x="240" y="0" width="84" height="22" rx="5" fill="#252525"/><text x="282" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">PostgreSQL</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Tellza -->
+  <g transform="translate(460, 20)">
+    <rect width="420" height="162" rx="12" fill="#191919" stroke="#BDFB04" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#232914" stroke="#BDFB04" stroke-opacity="0.6"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="20">⚡</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Tellza</text>
+    <rect x="72" y="44" width="78" height="18" rx="9" fill="#BDFB04"/>
+    <text x="111" y="56.5" text-anchor="middle" fill="#191919" font-family="ui-monospace, monospace" font-size="10" font-weight="800">● BUILDING</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">New product currently in active development —</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">built for real-world usability and speed.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="86" height="22" rx="5" fill="#252525"/><text x="43" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Full-Stack</text>
+      <rect x="92" y="0" width="62" height="22" rx="5" fill="#252525"/><text x="123" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Mobile</text>
+      <rect x="160" y="0" width="78" height="22" rx="5" fill="#252525"/><text x="199" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Shipping</text>
+    </g>
+  </g>
+
+  <!-- Card 3: ExamGard -->
+  <g transform="translate(20, 198)">
+    <rect width="420" height="162" rx="12" fill="#191919" stroke="#DFDED7" stroke-opacity="0.25" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="20">🛡️</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">ExamGard</text>
+    <rect x="72" y="44" width="72" height="18" rx="9" fill="#2a2a2a" stroke="#DFDED7" stroke-opacity="0.4"/>
+    <text x="108" y="56.5" text-anchor="middle" fill="#DFDED7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">● SHIPPED</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Digital assessment platform with role-based</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">access control and automated workflows.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#252525"/><text x="32" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Next.js</text>
+      <rect x="70" y="0" width="74" height="22" rx="5" fill="#252525"/><text x="107" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Supabase</text>
+      <rect x="150" y="0" width="84" height="22" rx="5" fill="#252525"/><text x="192" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">PostgreSQL</text>
+      <rect x="240" y="0" width="72" height="22" rx="5" fill="#252525"/><text x="276" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Tailwind</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Shopio -->
+  <g transform="translate(460, 198)">
+    <rect width="420" height="162" rx="12" fill="#191919" stroke="#DFDED7" stroke-opacity="0.25" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="20">🛍️</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Shopio</text>
+    <rect x="72" y="44" width="72" height="18" rx="9" fill="#2a2a2a" stroke="#DFDED7" stroke-opacity="0.4"/>
+    <text x="108" y="56.5" text-anchor="middle" fill="#DFDED7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">● SHIPPED</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Mobile-first e-commerce application built</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">on clean architecture principles.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#252525"/><text x="32" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Flutter</text>
+      <rect x="70" y="0" width="52" height="22" rx="5" fill="#252525"/><text x="96" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Dart</text>
+      <rect x="128" y="0" width="74" height="22" rx="5" fill="#252525"/><text x="165" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Riverpod</text>
+    </g>
+  </g>
+
+  <!-- Card 5: INSA Talent -->
+  <g transform="translate(20, 376)">
+    <rect width="420" height="160" rx="12" fill="#191919" stroke="#DFDED7" stroke-opacity="0.25" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="20">🏛️</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">INSA Talent</text>
+    <rect x="72" y="44" width="72" height="18" rx="9" fill="#2a2a2a" stroke="#DFDED7" stroke-opacity="0.4"/>
+    <text x="108" y="56.5" text-anchor="middle" fill="#DFDED7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">● SHIPPED</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Collaborative workspace for institutional</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">teams and talent tracking.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#252525"/><text x="32" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Next.js</text>
+      <rect x="70" y="0" width="84" height="22" rx="5" fill="#252525"/><text x="112" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">TypeScript</text>
+      <rect x="160" y="0" width="74" height="22" rx="5" fill="#252525"/><text x="197" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Supabase</text>
+    </g>
+  </g>
+
+  <!-- Card 6: Sift -->
+  <g transform="translate(460, 376)">
+    <rect width="420" height="160" rx="12" fill="#191919" stroke="#DFDED7" stroke-opacity="0.25" stroke-width="1.2"/>
+    <rect x="18" y="18" width="42" height="42" rx="10" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35"/>
+    <text x="39" y="45" text-anchor="middle" fill="#BDFB04" font-size="20">🧠</text>
+    <text x="72" y="36" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Sift</text>
+    <rect x="72" y="44" width="72" height="18" rx="9" fill="#2a2a2a" stroke="#DFDED7" stroke-opacity="0.4"/>
+    <text x="108" y="56.5" text-anchor="middle" fill="#DFDED7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">● SHIPPED</text>
+    <text x="18" y="84" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Dump your thoughts — parses them into</text>
+    <text x="18" y="102" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">tasks, events, and reminders.</text>
+    <g transform="translate(18, 120)">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#252525"/><text x="32" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Next.js</text>
+      <rect x="70" y="0" width="84" height="22" rx="5" fill="#252525"/><text x="112" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">TypeScript</text>
+      <rect x="160" y="0" width="74" height="22" rx="5" fill="#252525"/><text x="197" y="14.5" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Supabase</text>
+    </g>
+  </g>
+</svg>

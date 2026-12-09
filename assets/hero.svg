@@ -1,0 +1,66 @@
+<svg width="100%" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191919"/>
+      <stop offset="100%" stop-color="#1f2314"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#DFDED7" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="900" height="230" rx="16" fill="url(#heroBg)"/>
+  <rect width="900" height="230" rx="16" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="898" height="228" rx="15" stroke="#DFDED7" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Top-Right Tilted Tag Badge -->
+  <g transform="translate(715, 22) rotate(4)">
+    <rect x="0" y="0" width="152" height="26" rx="6" fill="#BDFB04"/>
+    <text x="76" y="17" text-anchor="middle" fill="#191919" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing="0.4">
+      @ACA · TELLZA
+    </text>
+  </g>
+
+  <!-- Left Monogram Badge -->
+  <rect x="38" y="42" width="68" height="68" rx="14" fill="#FFFFFF"/>
+  <rect x="42" y="46" width="60" height="60" rx="10" fill="#191919"/>
+  <text x="72" y="88" text-anchor="middle" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="900">
+    G
+  </text>
+
+  <!-- Greeting + Highlighted Name Pill -->
+  <text x="124" y="82" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">
+    Hi, I'm
+  </text>
+  <rect x="240" y="48" width="286" height="44" rx="10" fill="#BDFB04"/>
+  <text x="383" y="80" text-anchor="middle" fill="#191919" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="900" letter-spacing="-0.5">
+    Girum Endalkachew
+  </text>
+
+  <!-- Subtitle -->
+  <text x="124" y="116" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500">
+    Full-Stack &amp; Mobile Developer @ African Chess Academy · Self-Taught Builder
+  </text>
+
+  <!-- Skill / Focus Pills Row -->
+  <g transform="translate(124, 140)">
+    <rect x="0" y="0" width="122" height="28" rx="7" fill="#232914" stroke="#BDFB04" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="61" y="18" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Web Platforms</text>
+
+    <rect x="132" y="0" width="108" height="28" rx="7" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="186" y="18" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Mobile Apps</text>
+
+    <rect x="250" y="0" width="112" height="28" rx="7" fill="#242424" stroke="#DFDED7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="306" y="18" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">AI-Powered</text>
+
+    <rect x="372" y="0" width="154" height="28" rx="7" fill="#232914" stroke="#BDFB04" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="449" y="18" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">Clean Architecture</text>
+  </g>
+
+  <!-- Animated Bottom Accent Pulse Line -->
+  <rect x="38" y="196" width="824" height="3" rx="1.5" fill="#2b2b2b"/>
+  <rect x="38" y="196" width="220" height="3" rx="1.5" fill="#BDFB04">
+    <animate attributeName="x" values="38;642;38" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

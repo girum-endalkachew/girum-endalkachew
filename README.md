@@ -1,16 +1,18 @@
 <!-- ===================================================================== -->
-<!--   GIRUM ENDALKACHEW — ANIMATED GITHUB PROFILE                         -->
+<!--   GIRUM ENDALKACHEW — BENTO SVG GITHUB PROFILE                        -->
 <!--   Palette: Midnight (#191919) · Electric Lime (#BDFB04)               -->
 <!--            Warm Gray (#DFDED7) · Pure White (#FFFFFF)                 -->
 <!-- ===================================================================== -->
 
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Girum Endalkachew Header" />
+  <img src="./assets/hero.svg" width="100%" alt="Girum Endalkachew — Full-Stack & Mobile Developer" />
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=BDFB04&background=19191900&center=true&vCenter=true&multiline=false&width=720&height=45&lines=Full-Stack+%26+Mobile+Developer+%40+African+Chess+Academy;Self-Taught+Builder+%E2%80%94+Years+of+Shipping+Real+Products;Web+%C2%B7+Mobile+%C2%B7+AI-Powered+Systems+%C2%B7+Clean+Architecture;learn+%E2%86%92+build+%E2%86%92+fail+%E2%86%92+improve+%E2%86%92+ship+%E2%86%92+repeat" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=BDFB04&background=19191900&center=true&vCenter=true&multiline=false&width=720&height=38&lines=Full-Stack+%26+Mobile+Developer+%40+African+Chess+Academy;Self-Taught+Builder+%E2%80%94+Years+of+Shipping+Real+Products;Currently+Building+African+Chess+Academy+%26+Tellza;learn+%E2%86%92+build+%E2%86%92+fail+%E2%86%92+improve+%E2%86%92+ship+%E2%86%92+repeat" alt="Typing SVG" />
   </a>
 </div>
 
@@ -37,138 +39,32 @@
 
 <br/>
 
----
-
-## `01 // ABOUT ME`
-
-```ts
-const girum = {
-  role: "Full-Stack & Mobile Developer",
-  currentlyAt: "African Chess Academy (ACA)",
-  background: "Self-taught · Years of coding & shipping",
-  focus: ["Web Platforms", "Mobile Apps", "AI-Powered Products", "Clean Architecture"],
-  currentlyBuilding: ["African Chess Academy", "Tellza"],
-  cycle: "learn → build → fail → improve → ship → repeat",
-};
-```
-
-I'm a **self-taught developer** who works across the entire stack — from UI and mobile interfaces to databases and automated workflows. Currently building full-stack and mobile experiences at **African Chess Academy (ACA)**, I care deeply about **clean architecture**, **real-world usability**, and **shipping products that actually work**.
+<div align="center">
+  <img src="./assets/stats.svg" width="100%" alt="On GitHub Bento Stats" />
+</div>
 
 <br/>
 
----
-
-## `02 // FEATURED PRODUCTS`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>♟️ African Chess Academy (ACA)</h3>
-      <p>Ed-tech platform powering student cohorts, tournaments, and coach portals.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-191919?style=flat-square&logo=nextdotjs&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/TypeScript-191919?style=flat-square&logo=typescript&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Supabase-191919?style=flat-square&logo=supabase&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/PostgreSQL-191919?style=flat-square&logo=postgresql&logoColor=BDFB04" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Tellza</h3>
-      <p>Currently building &amp; shipping — new product in active development.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-In%20Progress-BDFB04?style=flat-square&labelColor=191919" />
-        <img src="https://img.shields.io/badge/Full--Stack-191919?style=flat-square&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Mobile-191919?style=flat-square&logoColor=BDFB04" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ ExamGard</h3>
-      <p>Digital assessment platform with role-based access and automated workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-191919?style=flat-square&logo=nextdotjs&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Supabase-191919?style=flat-square&logo=supabase&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/PostgreSQL-191919?style=flat-square&logo=postgresql&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Tailwind-191919?style=flat-square&logo=tailwindcss&logoColor=BDFB04" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛍️ Shopio</h3>
-      <p>Mobile-first e-commerce app built on clean architecture principles.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-191919?style=flat-square&logo=flutter&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Dart-191919?style=flat-square&logo=dart&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Riverpod-191919?style=flat-square&logoColor=BDFB04" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ INSA Talent</h3>
-      <p>Collaborative workspace for institutional teams and talent tracking.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-191919?style=flat-square&logo=nextdotjs&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/TypeScript-191919?style=flat-square&logo=typescript&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Supabase-191919?style=flat-square&logo=supabase&logoColor=BDFB04" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Sift</h3>
-      <p>Dump your thoughts — automatically parses them into tasks, events, and reminders.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-191919?style=flat-square&logo=nextdotjs&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/TypeScript-191919?style=flat-square&logo=typescript&logoColor=BDFB04" />
-        <img src="https://img.shields.io/badge/Supabase-191919?style=flat-square&logo=supabase&logoColor=BDFB04" />
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/heatmap.svg" width="100%" alt="GitHub Contribution Heatmap" />
+</div>
 
 <br/>
 
----
+<div align="center">
+  <img src="./assets/activity.svg" width="100%" alt="30-Day Contribution Activity Chart" />
+</div>
 
-## `03 // TECH STACK`
+<br/>
+
+<div align="center">
+  <img src="./assets/projects.svg" width="100%" alt="Featured Products" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,supabase,postgres,flutter,dart,kotlin,git,figma,docker,vscode,androidstudio&perline=8&theme=dark" alt="Tech Stack Icons" />
-</div>
-
-<br/>
-
-<div align="center">
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend** | `Next.js` · `React` · `TypeScript` · `Tailwind CSS` |
-| **Backend & DB** | `Node.js` · `Express` · `Supabase` · `PostgreSQL` |
-| **Mobile** | `Flutter` · `Dart` · `Riverpod` · `Kotlin` |
-| **Tools** | `Git` · `Figma` · `Docker` · `VS Code` · `Android Studio` |
-
-</div>
-
-<br/>
-
----
-
-## `04 // GITHUB ANALYTICS`
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=girum-endalkachew&theme=github_dark" alt="GitHub Profile Details" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=girum-endalkachew&theme=github_dark" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=girum-endalkachew&theme=github_dark" alt="Repos per Language" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=girum-endalkachew&background=191919&border=DFDED7&stroke=DFDED7&ring=BDFB04&fire=BDFB04&currStreakLabel=BDFB04&sideLabels=DFDED7&dates=DFDED7&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 </div>
 
 <br/>

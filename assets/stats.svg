@@ -1,0 +1,59 @@
+<svg width="100%" height="236" viewBox="0 0 900 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="236" rx="16" fill="#191919" stroke="#DFDED7" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="24" y="34" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800">On GitHub</text>
+  <text x="876" y="34" text-anchor="end" fill="#DFDED7" fill-opacity="0.65" font-family="ui-monospace, monospace" font-size="11">Updated · Dec 9, 2026</text>
+
+  <!-- Top 4 Bento Stat Cards -->
+  <!-- Card 1: Total Contributions -->
+  <g transform="translate(24, 52)">
+    <rect width="202" height="106" rx="12" fill="#232914" stroke="#BDFB04" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="42" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="900">1,435</text>
+    <text x="16" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">contributions</text>
+    <text x="16" y="86" fill="#DFDED7" fill-opacity="0.75" font-family="ui-monospace, monospace" font-size="10.5">last 12 months</text>
+  </g>
+
+  <!-- Card 2: Current Streak -->
+  <g transform="translate(240, 52)">
+    <rect width="202" height="106" rx="12" fill="#202020" stroke="#DFDED7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <text x="16" y="42" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="900">4 days</text>
+    <text x="16" y="68" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">current streak</text>
+    <text x="16" y="86" fill="#DFDED7" fill-opacity="0.75" font-family="ui-monospace, monospace" font-size="10.5">active momentum</text>
+  </g>
+
+  <!-- Card 3: Longest Streak -->
+  <g transform="translate(456, 52)">
+    <rect width="202" height="106" rx="12" fill="#202020" stroke="#DFDED7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <text x="16" y="42" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="900">50 days</text>
+    <text x="16" y="68" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">longest streak</text>
+    <text x="16" y="86" fill="#DFDED7" fill-opacity="0.75" font-family="ui-monospace, monospace" font-size="10.5">consistency record</text>
+  </g>
+
+  <!-- Card 4: Total Commits -->
+  <g transform="translate(672, 52)">
+    <rect width="204" height="106" rx="12" fill="#232914" stroke="#BDFB04" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="42" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="900">1,380</text>
+    <text x="16" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">commits</text>
+    <text x="16" y="86" fill="#DFDED7" fill-opacity="0.75" font-family="ui-monospace, monospace" font-size="10.5">past year</text>
+  </g>
+
+  <!-- Bottom 3 Pill Cards -->
+  <g transform="translate(24, 174)">
+    <rect width="274" height="40" rx="10" fill="#222222" stroke="#DFDED7" stroke-opacity="0.22"/>
+    <text x="20" y="25" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="900">35</text>
+    <text x="64" y="24.5" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">public repositories</text>
+  </g>
+
+  <g transform="translate(313, 174)">
+    <rect width="274" height="40" rx="10" fill="#222222" stroke="#DFDED7" stroke-opacity="0.22"/>
+    <text x="20" y="25" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="900">28</text>
+    <text x="64" y="24.5" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">pull requests</text>
+  </g>
+
+  <g transform="translate(602, 174)">
+    <rect width="274" height="40" rx="10" fill="#222222" stroke="#DFDED7" stroke-opacity="0.22"/>
+    <text x="20" y="25" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="900">12</text>
+    <text x="64" y="24.5" fill="#DFDED7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">stars earned</text>
+  </g>
+</svg>
