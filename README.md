@@ -58,21 +58,7 @@ I'm a **self-taught developer** who works across the entire stack — from UI an
 
 ---
 
-## `02 // CONTRIBUTION SNAKE`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/girum-endalkachew/girum-endalkachew/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/girum-endalkachew/girum-endalkachew/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/girum-endalkachew/girum-endalkachew/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
-<br/>
-
----
-
-## `03 // FEATURED PRODUCTS`
+## `02 // FEATURED PRODUCTS`
 
 <table>
   <tr>
@@ -143,7 +129,7 @@ I'm a **self-taught developer** who works across the entire stack — from UI an
 
 ---
 
-## `04 // TECH STACK`
+## `03 // TECH STACK`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,supabase,postgres,flutter,dart,kotlin,git,figma,docker,vscode,androidstudio&perline=8&theme=dark" alt="Tech Stack Icons" />
@@ -166,7 +152,7 @@ I'm a **self-taught developer** who works across the entire stack — from UI an
 
 ---
 
-## `05 // GITHUB ANALYTICS`
+## `04 // GITHUB ANALYTICS`
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=girum-endalkachew&show_icons=true&bg_color=191919&title_color=BDFB04&icon_color=BDFB04&text_color=FFFFFF&border_color=DFDED7&ring_color=BDFB04" alt="GitHub Stats" />
