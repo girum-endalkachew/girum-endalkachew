@@ -5,7 +5,7 @@
 <!-- ===================================================================== -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:191919,85:191919,100:BDFB04&height=210&section=header&text=Girum%20Endalkachew&fontSize=48&fontColor=BDFB04&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Developer%20%40%20African%20Chess%20Academy&descSize=18&descColor=FFFFFF&descAlignY=60&animation=fadeIn" width="100%" alt="Girum Endalkachew Header" />
+  <img src="./assets/header.svg" width="100%" alt="Girum Endalkachew Header" />
 </div>
 
 <div align="center">
@@ -155,20 +155,20 @@ I'm a **self-taught developer** who works across the entire stack — from UI an
 ## `04 // GITHUB ANALYTICS`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=girum-endalkachew&show_icons=true&bg_color=191919&title_color=BDFB04&icon_color=BDFB04&text_color=FFFFFF&border_color=DFDED7&ring_color=BDFB04" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=girum-endalkachew&layout=compact&bg_color=191919&title_color=BDFB04&text_color=FFFFFF&border_color=DFDED7" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=girum-endalkachew&theme=github_dark" alt="GitHub Profile Details" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=girum-endalkachew&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=girum-endalkachew&theme=github_dark" alt="Repos per Language" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=girum-endalkachew&background=191919&border=DFDED7&stroke=DFDED7&ring=BDFB04&fire=BDFB04&currStreakLabel=BDFB04&sideLabels=DFDED7&dates=DFDED7&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=girum-endalkachew&theme=darkhub&no-frame=false&row=1&column=6&margin-w=10&margin-h=10&bg_color=191919&title_color=BDFB04&text_color=FFFFFF" alt="GitHub Trophies" />
 </div>
 
 <br/>

@@ -1,0 +1,56 @@
+<svg width="100%" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191919"/>
+      <stop offset="75%" stop-color="#191919"/>
+      <stop offset="100%" stop-color="#222a09"/>
+    </linearGradient>
+    <linearGradient id="limeWave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BDFB04" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#BDFB04" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#BDFB04" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DFDED7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Midnight Card Background -->
+  <rect width="1200" height="210" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="210" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="208" rx="13" stroke="#DFDED7" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Animated Electric Lime Accent Wave -->
+  <path d="M0 165 Q 300 130 600 165 T 1200 165 L 1200 210 L 0 210 Z" fill="#BDFB04" fill-opacity="0.08">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 165 Q 300 130 600 165 T 1200 165 L 1200 210 L 0 210 Z;
+              M0 165 Q 300 195 600 160 T 1200 165 L 1200 210 L 0 210 Z;
+              M0 165 Q 300 130 600 165 T 1200 165 L 1200 210 L 0 210 Z"/>
+  </path>
+
+  <path d="M0 175 Q 300 145 600 175 T 1200 175" stroke="url(#limeWave)" stroke-width="2.5" fill="none">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 175 Q 300 145 600 175 T 1200 175;
+              M0 175 Q 300 200 600 170 T 1200 175;
+              M0 175 Q 300 145 600 175 T 1200 175"/>
+  </path>
+
+  <!-- Status Pill -->
+  <rect x="445" y="28" width="310" height="26" rx="13" fill="#BDFB04" fill-opacity="0.12" stroke="#BDFB04" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="465" cy="41" r="4.5" fill="#BDFB04">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="608" y="45" text-anchor="middle" fill="#BDFB04" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
+    BUILDING REAL PRODUCTS &amp; SHIPPING
+  </text>
+
+  <!-- Main Name -->
+  <text x="600" y="102" text-anchor="middle" fill="#BDFB04" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
+    Girum Endalkachew
+  </text>
+
+  <!-- Role Subtitle -->
+  <text x="600" y="138" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">
+    Full-Stack &amp; Mobile Developer @ African Chess Academy
+  </text>
+</svg>
